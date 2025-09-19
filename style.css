@@ -1,0 +1,47 @@
+body {
+    background-color: #121212;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.relogio {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.tempo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tempo span {
+    font-size: 3em;
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+.tempo p {
+    font-size: 1em;
+    margin-top: 5px;
+    color: #b0b0b0;
+}
